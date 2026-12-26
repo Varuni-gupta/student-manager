@@ -201,7 +201,7 @@ function editStudent(student) {
 
     document.getElementById("address").value = student.address;
 
-    // MockAPI uses id, not _id
+    
     editId = student.id;
 
     submitBtn.textContent = "Update Student";
